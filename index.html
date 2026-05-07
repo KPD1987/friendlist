@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaverilista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Kaverilista</h1>
+
+        <p class="info">
+            Lisää listalle kymmenen kaverin nimet. Voit poistaa yksittäisiä kavereita klikkaamalla nimeä tai viimeisimmän lisätyn kaverin "Poista viimeinen kaveri" -painikkeella. 
+            Järjestä kaverit aakkosjärjestykseen "Järjestä kaverit" -painikkeella.
+        </p>
+
+        <div class="form-area">
+            <input 
+                type="text" 
+                id="nameInput" 
+                placeholder="Kirjoita kaverin nimi"
+            >
+        
+                <button id="addButton">Lisää kaveri</button>
+                <button id="deleteButton">Poista viimeinen kaveri</button>
+                <button id="organizeButton">Järjestä kaverit</button>
+        </div>
+
+        <p id="message"></p>
+
+        <ul id="friendList"></ul>
+
+        <p class="counter">
+            Lisättyjä kavereita: <span id="friendCount">0</span> / 10
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
